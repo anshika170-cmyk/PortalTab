@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PortalTab — Cross-Window Physics</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="world" aria-label="Interactive physics sandbox"></canvas>
+
+  <main class="hud">
+    <header class="brand">
+      <div class="brand-mark">◉</div>
+      <div>
+        <h1>PORTALTAB</h1>
+        <p>CROSS-WINDOW PHYSICS</p>
+      </div>
+    </header>
+
+    <section class="status-panel">
+      <div class="status-row">
+        <span class="muted">THIS WINDOW</span>
+        <strong id="windowId">Connecting…</strong>
+      </div>
+      <div class="status-row">
+        <span class="muted">PEER STATUS</span>
+        <strong class="status-value"><i id="statusDot"></i><span id="peerStatus">Searching</span></strong>
+      </div>
+      <div class="status-row">
+        <span class="muted">PORTAL</span>
+        <strong id="portalStatus">No connection</strong>
+      </div>
+      <div class="status-row">
+        <span class="muted">BALL OWNER</span>
+        <strong id="ownerStatus">This window</strong>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button id="spawnButton" type="button">＋ Reset / Spawn Ball</button>
+      <p>Click and drag the ball, then release to flick it.</p>
+      <p class="hint">Open this page in two windows and place them side-by-side.</p>
+    </section>
+    <div class="footer">BROADCASTCHANNEL <span>•</span> REQUESTANIMATIONFRAME</div>
+  </main>
+
+  <div class="edge-label edge-left">PORTAL</div>
+  <div class="edge-label edge-right">PORTAL</div>
+  <script src="script.js"></script>
+</body>
+</html>
